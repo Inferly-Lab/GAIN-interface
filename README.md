@@ -61,5 +61,3 @@ Otwórz [localhost:4173](http://localhost:4173). Serwer zatrzymasz przez Ctrl+C.
 Po zmianach w generatorze uruchom `npm run build`, a następnie `npm test`. Do repozytorium dołącz także wygenerowane pliki z katalogu docs. Bezpośrednie zmiany w docs/index.html i docs/projekt/index.html zostaną zastąpione podczas kolejnego generowania.
 
 Aby opublikować prototyp w [repozytorium Inferly-Lab/GAIN-interface](https://github.com/Inferly-Lab/GAIN-interface), w ustawieniach GitHub Pages wybierz **Deploy from a branch**, gałąź zawierającą projekt i katalog **/docs**.
-# GAIN-interface
-# GAIN-interface

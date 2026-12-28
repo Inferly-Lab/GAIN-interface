@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Automatyzacje · gAIn</title>
+<link rel="stylesheet" href="../style.css">
+<script defer src="../app.js"></script>
+<script defer src="../sidebar.js"></script></head>
+<body>
+<div class="sky" aria-hidden="true"><div class="nebula"></div></div>
+<aside>
+<details open>
+<summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 17Q-2 4 12 3C25 3 25 21 12 21L8 20 3 21Z"/></svg>Historia czatów <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></summary>
+<button id="newChat"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></svg>Nowy czat</button>
+<input id="lookup" type="search" aria-label="Szukaj w czatach" placeholder="Szukaj w czatach…" autocomplete="off">
+<div class="results"></div>
+<p id="no-results" role="status"></p>
+<p id="storageError" role="alert"></p>
+</details>
+</aside>
+<main>
+<header><a href="../index.html" aria-label="gAIn – strona główna"><img src="../logo/puls.svg" alt="gAIn"></a>
+<p>Twój asystent</p></header>
+<div class="links"><a href="../index.html">← Start</a><a href="../kreator/index.html">Moje automatyzacje ↗</a></div>
+<section id="thread" aria-label="Wiadomości" hidden></section>
+<form>
+<textarea required aria-label="Polecenie" placeholder="Co dzisiaj zrobimy?" maxlength="500"></textarea>
+<div id="files"></div>
+<div class="tools">
+<button type="button" id="add" title="Nowy szkic" aria-label="Nowy szkic"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></svg></button>
+<button type="button" id="attach" title="Dodaj pliki" aria-label="Dodaj pliki"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 9v7a7 7 0 0 0 14 0V6a5 5 0 0 0-10 0v9a2 2 0 0 0 4 0V7"/></svg></button>
+<input type="file" multiple hidden>
+<button type="button" id="mic" title="Dyktuj" aria-label="Dyktuj"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 5a3 3 0 0 1 6 0v6a3 3 0 0 1-6 0ZM4 11a8 8 0 0 0 16 0M12 19v3m-3 0h6"/></svg></button>
+<label><select aria-label="Tryb"><option>gAIn</option><option>Generuj</option><option>Automatyzuj</option><option>Integruj</option><option>Nawiguj</option></select><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></label>
+<button class="submit" aria-label="Wyślij wiadomość" title="Wyślij wiadomość"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 19V5m-6 6 6-6 6 6"/></svg></button>
+</div></form>
+<p role="status"></p>
+
+<section id="lista"><div class="heading"><h1>Twoje automatyzacje</h1>
+<input type="search" placeholder="Szukaj…" aria-label="Szukaj automatyzacji"></div>
+<div class="grid"><button class="card task c0" data-mode="1" data-prompt="Przygotuj odpowiedzi na pytania klientów na podstawie firmowego FAQ."><span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 17Q-2 4 12 3C25 3 25 21 12 21L8 20 3 21Z"/></svg><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></svg></span>Chatbot firmowy</button><button class="card task c1" data-mode="2" data-prompt="Po złożeniu zamówienia sprawdź stan magazynu i przygotuj potwierdzenie."><span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2l9 5v10l-9 5-9-5V7ZM3 7l9 5 9-5M12 12v10"/></svg><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></svg></span>Obsługa zamówień</button><button class="card task c2" data-mode="3" data-prompt="Porównaj kontakty w CRM i arkuszu. Wskaż duplikaty przed aktualizacją."><span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 11a8 8 0 0 1 14-5l2 2m0-5v5h-5M20 13a8 8 0 0 1-14 5l-2-2m0 5v-5h5"/></svg><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></svg></span>Synchronizacja danych</button><button class="card task c3" data-mode="4" data-prompt="Wykryj opóźnione procesy i przygotuj zestawienie alertów."><span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 4h12q2 0 2 2v12q0 2-2 2H6q-2 0-2-2V6q0-2 2-2ZM4 12h3l3 4 5-8 3 4h2"/></svg><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></svg></span>Monitoring procesów</button><button class="card task c0" data-mode="1" data-prompt="Przygotuj ofertę na podstawie briefu klienta."><span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h9l5 5v11q0 2-2 2H6q-2 0-2-2V5q0-2 2-2ZM9 10h6m-6 4h4"/></svg><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></svg></span>Tworzenie dokumentów</button><button class="card task c1" data-mode="2" data-prompt="Odczytaj kwoty i terminy płatności z faktur i przekaż je do akceptacji."><span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 21V5q0-2 2-2h12q2 0 2 2v16l-3-2-3 2-2-2-3 2-2-2ZM9 9h6m-6 4h4"/></svg><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></svg></span>Obieg faktur</button><button class="card task c2" data-mode="3" data-prompt="Połącz dane klientów ze sklepu i CRM według adresu e-mail."><span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 6a7 3 0 1 0 14 0a7 3 0 1 0-14 0M5 6v12a7 3 0 0 0 14 0V6M5 12a7 3 0 0 0 14 0"/></svg><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></svg></span>Baza klientów</button><button class="card task c3" data-mode="4" data-prompt="Porównaj sprzedaż z poprzednim miesiącem i wskaż największe zmiany."><span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 15l7-7 4 4 9-9M4 18v3m4-7v7m4-5v5m4-7v7m4-11v11"/></svg><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></svg></span>Raport sprzedaży</button></div><p id="empty" hidden>Brak wyników. Zmień tryb lub wyszukiwaną frazę.</p></section>
+<dialog><button id="close" aria-label="Zamknij">×</button><h2>Szkic automatyzacji</h2><pre></pre><a id="edit">Otwórz kreator</a> <a id="download" download="gain.json">Pobierz JSON</a></dialog>
+</main></body></html>
