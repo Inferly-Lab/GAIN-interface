@@ -62,3 +62,4 @@ Po zmianach w generatorze uruchom `npm run build`, a następnie `npm test`. Do r
 
 Aby opublikować prototyp w [repozytorium Inferly-Lab/GAIN-interface](https://github.com/Inferly-Lab/GAIN-interface), w ustawieniach GitHub Pages wybierz **Deploy from a branch**, gałąź zawierającą projekt i katalog **/docs**.
 # GAIN-interface
+# GAIN-interface
